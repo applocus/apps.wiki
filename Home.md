@@ -1,0 +1,1 @@
+The site is a huge database of open proxies, which are continually and continuously updated. In the main list will only include pre-tested proxies. For each IP-address Specifies the country boot a small test page, the last date of verification, the host name IP.
